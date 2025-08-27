@@ -1,0 +1,23 @@
+*
+{
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+img
+{
+    height: 200px;
+    width: 100%;
+    object-fit: contain;
+}
+.col-card
+{
+    height: 250px;
+}
+h1
+{
+    font-size: calc(1.425rem + 2.1vw);
+    font-weight: 700;
+    background: -webkit-linear-gradient(315deg, #1e30f3 10%, rgb(255, 0, 76) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
